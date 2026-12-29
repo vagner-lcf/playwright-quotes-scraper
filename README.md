@@ -14,7 +14,7 @@ A lightweight Python ETL (Extract, Transform, Load) pipeline for automated and r
 
 ## Technologies & Core Concepts
 
-- **Python 3.11+**
+- **Python 3.12+**
 - **Playwright:** Web automation and browser navigation management.
 - **Pandas:** Data structuring and export.
 - **Pytest:** Unit test coverage.
@@ -27,7 +27,7 @@ A lightweight Python ETL (Extract, Transform, Load) pipeline for automated and r
 
 Clone the repository and enter the project folder:
 ```bash
-git clone [https://github.com/vagner-lcf/playwright-quotes-scraper.git](https://github.com/vagner-lcf/playwright-quotes-scraper.git)
+git clone https://github.com/vagner-lcf/playwright-quotes-scraper.git
 cd playwright-quotes-scraper
 ```
 
@@ -78,7 +78,7 @@ xdg-open data || open data
 
 ## Testing
 
-Execute a suíte de testes com `pytest`:
+Run the test suite with `pytest`:
 
 ```bash
 python -m pytest

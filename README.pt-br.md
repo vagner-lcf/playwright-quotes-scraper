@@ -8,13 +8,13 @@ Uma leve pipeline ETL (Extract, Transform, Load) em Python para realizar scrapin
 
 - **Abertura e acesso do browser:** gerencia a inicialização e navegação do browser Chromium de forma resiliente.
 - **Resiliência:** implementa tratamento de timeout, tentativas de navegação e fallback com recarregamento da página para casos de falha no carregamento de conteúdo.
-- **Transformação de dados:** limpa, sanitiza (remoção de aspas e espaços NBSP), descarta incompletos e deduplica os dados O(1).
+- **Transformação de dados:** limpa, sanitiza (remoção de aspas e espaços NBSP), descarta incompletos e deduplica os registros usando um set (verificação de duplicidade em O(1) na média).
 - **Persistência:** exporta dados processados ​​para um arquivo CSV, sobrescrevendo o arquivo existente para a mesma data de execução.
 - **Testes unitários:** testes com Pytest cobrindo as regras de sanitização, validação e deduplicação dos dados.
 
 ## Tecnologias e Conceitos Aplicados
 
-- **Python 3.11+**
+- **Python 3.12+**
 - **Playwright:** automação e gerenciamento de navegação web.
 - **Pandas:** estruturação e exportação dos dados.
 - **Pytest:** cobertura de testes unitários.
@@ -27,7 +27,7 @@ Uma leve pipeline ETL (Extract, Transform, Load) em Python para realizar scrapin
 
 Clone o repositório e entre na pasta do projeto:
 ```bash
-git clone [https://github.com/vagner-lcf/playwright-quotes-scraper.git](https://github.com/vagner-lcf/playwright-quotes-scraper.git)
+git clone https://github.com/vagner-lcf/playwright-quotes-scraper.git
 cd playwright-quotes-scraper
 ```
 
